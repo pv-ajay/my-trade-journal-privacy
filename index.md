@@ -15,6 +15,7 @@ This Privacy Policy explains how information is stored, processed, and protected
 My Trade Journal stores trading records and related information locally on the user's Windows computer using an SQLite database.
 
 This information may include:
+
 - Trade dates and securities
 - Buy and sell prices
 - Quantities and charges
@@ -22,68 +23,60 @@ This information may include:
 - Trading setups and notes
 - Trade status and exit dates
 
-Trading records are not uploaded to the developer's licensing server as part of the application's normal operation.
+Trading records are stored on the user's device. The application does not upload these records to servers operated by the developer.
 
-Users are responsible for protecting their computer and maintaining backups of their trading records.
+Users are responsible for protecting their computers and maintaining backups of their trading records.
 
-## 3. License Verification
+## 3. Microsoft Store Licensing and Trial Verification
 
-My Trade Journal uses an online licensing service powered by Supabase to validate application licenses.
+The Microsoft Store edition uses official Microsoft Store services to check purchase entitlements and trial status.
 
-During license verification, the application may transmit:
-- Machine identification information
-- License-related information
-- License status and activation details
+When the application checks licensing or trial status, it communicates with Microsoft Store services.
 
-This information is used for license activation, validation, and preventing unauthorized use of the application.
+Microsoft processes any associated account, purchase, and licensing information according to its own Privacy Statement.
 
-## 4. Microsoft Store Purchases
+The developer does not directly collect or store customers' Microsoft account passwords, payment card details, or billing information.
 
-When the application is purchased through Microsoft Store, Microsoft processes the purchase and payment information according to its own privacy policy.
+## 4. Data Sharing
 
-The application uses Microsoft Store licensing services to verify purchase entitlements.
+Trading records stored in the local database are not transmitted to the developer or shared with third parties by the application.
 
-The developer does not directly process customers' payment card information.
+Microsoft may process information required for Store purchases, account management, and licensing verification according to Microsoft's Privacy Statement.
 
-## 5. Data Sharing
+## 5. Data Security
 
-Trading records stored in the local database are not shared with the developer through the application's normal operation.
+Trading records are stored locally on the user's Windows device.
 
-License-related information is processed by the licensing service for authentication and validation.
+Users are encouraged to:
 
-Microsoft may process purchase and account information according to its own policies.
+- Protect their Windows account with a strong password.
+- Keep their computer and operating system secure.
+- Maintain regular backups of their local database files.
+- Avoid sharing their database files with unauthorized persons.
 
-## 6. Data Security
+## 6. Data Retention and Deletion
 
-The application uses local database storage and online license verification.
-
-Users should:
-- Protect their Windows account.
-- Keep their computer secure.
-- Maintain regular database backups.
-- Avoid sharing license information with others.
-
-## 7. Data Retention and Deletion
-
-Trading records remain on the user's computer until the user deletes them or removes the application data.
+Trading records remain on the user's computer until the user deletes them within the application or removes the local application data.
 
 Users should create a backup before uninstalling the application or making significant system changes.
 
-License-related information may be retained by the licensing service as necessary for license management.
+Microsoft manages the retention of information associated with Store purchases and licensing according to its own policies.
+
+## 7. Children's Privacy
+
+My Trade Journal is a general-purpose desktop productivity application and is not specifically designed to collect personal information from children.
 
 ## 8. Changes to This Privacy Policy
 
 This Privacy Policy may be updated when application features, licensing arrangements, or data practices change.
 
-The latest version will be published at the same privacy policy webpage.
+The latest version will be published at this same privacy policy webpage.
 
 ## 9. Contact Information
 
 For privacy-related questions or support concerning My Trade Journal, contact:
 
-**Developer:** Ajay P V  
-**Email:** ajaypv80@outlook.com
-
----
+**Developer:** Ajay P V
+**Email:** [ajaypv80@outlook.com](mailto\:ajaypv80@outlook.com)
 
 © 2026 Ajay P V. All rights reserved.
